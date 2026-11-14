@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rishu Raj </title>
+  <meta name="description" content="Portfolio of Rishu Raj, a third-year B.Tech CSE student and aspiring web developer." />
+
+  <!-- Fonts (falls back to system fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background glow blobs (decorative) -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <nav class="container nav-inner">
+      <a href="#home" class="logo">@<span>Rishu</span></a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===================== HOME ===================== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Rishu <span class="gradient-text">Raj</span></h1>
+          <h2 class="hero-title">B.Tech CSE Student | Aspiring Web Developer</h2>
+          <p class="hero-desc">
+            I'm a third-year Computer Science student who enjoys turning ideas into clean,
+            responsive websites. I'm looking for internships and entry-level opportunities
+            where I can learn, build and grow.
+          </p>
+          <div class="btn-row">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="Rishu_Raj_Resume.pdf" class="btn btn-glass" download>Download Resume</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-photo reveal">
+          <div class="photo-ring">
+            <img src="Rishu_pic.png" alt="Rishu Raj" class="profile-img" id="profileImg" />
+            <div class="photo-fallback" id="photoFallback">RR</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Get to know me</p>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        </div>
+
+        <div class="glass about-card reveal">
+          <p>
+            I'm <strong>Rishu Raj</strong>, a third-year B.Tech Computer Science &amp; Engineering
+            student at Lloyd Institute of Engineering and Technology, Greater Noida.
+          </p>
+          <p>
+            I'm passionate about <strong>Programming</strong>, <strong>Web Development</strong> and
+            <strong>Problem-Solving</strong>. I like understanding how things work, breaking big
+            problems into small steps, and building projects that people can actually use.
+          </p>
+          <p>
+            Right now I'm strengthening my Web Development skills and practising data structures
+            and algorithms, with the goal of landing an internship or an entry-level developer role.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">What I work with</p>
+          <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+          <p class="section-sub">
+            The bars show how comfortable I feel with each skill right now (self-assessed).
+          </p>
+        </div>
+
+        <!-- data-level = progress bar percentage. Edit these to match your own level. -->
+        <div class="skills-grid">
+          <div class="glass skill-card reveal">
+            <div class="skill-top"><span class="skill-icon">🌐</span><h3>HTML</h3></div>
+            <div class="bar"><div class="bar-fill" data-level="90"></div></div>
+          </div>
+          <div class="glass skill-card reveal">
+            <div class="skill-top"><span class="skill-icon">🎨</span><h3>CSS</h3></div>
+            <div class="bar"><div class="bar-fill" data-level="80"></div></div>
+          </div>
+          <div class="glass skill-card reveal">
+            <div class="skill-top"><span class="skill-icon">⚡</span><h3>JavaScript</h3></div>
+            <div class="bar"><div class="bar-fill" data-level="70"></div></div>
+          </div>
+          <div class="glass skill-card reveal">
+            <div class="skill-top"><span class="skill-icon">☕</span><h3>Java</h3></div>
+            <div class="bar"><div class="bar-fill" data-level="70"></div></div>
+          </div>
+          <div class="glass skill-card reveal">
+            <div class="skill-top"><span class="skill-icon">💻</span><h3>C++</h3></div>
+            <div class="bar"><div class="bar-fill" data-level="70"></div></div>
+          </div>
+          <div class="glass skill-card reveal">
+            <div class="skill-top"><span class="skill-icon">🧠</span><h3>Data Structures &amp; Algorithms</h3></div>
+            <div class="bar"><div class="bar-fill" data-level="50"></div></div>
+          </div>
+          <div class="glass skill-card reveal">
+            <div class="skill-top"><span class="skill-icon">🗄️</span><h3>Python</h3></div>
+            <div class="bar"><div class="bar-fill" data-level="65"></div></div>
+          </div>
+          <div class="glass skill-card reveal">
+            <div class="skill-top"><span class="skill-icon">🔧</span><h3>Git &amp; GitHub</h3></div>
+            <div class="bar"><div class="bar-fill" data-level="70"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">What I've built</p>
+          <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+          <p class="section-sub">Click a card to see more details.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="glass project-card reveal" tabindex="0">
+            <div class="project-thumb thumb-1">🩸</div>
+            <div class="project-body">
+              <h3>BloodConnect</h3>
+              <p class="project-short">
+                A web-based blood donation awareness and emergency request management system.
+              </p>
+              <div class="project-more">
+                <p>
+                  Helps spread awareness about blood donation and lets people raise emergency
+                  blood requests so that donors and those in need can be connected quickly.
+                </p>
+              </div>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="project-links">
+                <a href="https://github.com/rishu-works/Blood_Connect.git" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://bloodconnect-01.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass project-card reveal" tabindex="0">
+            <div class="project-thumb thumb-2">🌤️</div>
+            <div class="project-body">
+              <h3>Weather Forecast </h3>
+              <p class="project-short">
+               A responsive weather application that allows users to search for any city and view real-time weather information
+              </p>
+              <div class="project-more">
+                <p>
+                    Search weather by city name,
+                    Display current temperature,
+                    Show humidity percentage,
+                    Display wind speed,
+                    Weather information interface.
+                </p>
+              </div>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Weather API</span></div>
+              <div class="project-links">
+                <a href="https://github.com/rishu-raj10/Weather.git" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://weather-n9uo.onrender.com/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="glass project-card reveal" tabindex="0">
+            <div class="project-thumb thumb-3">🧮</div>
+            <div class="project-body">
+              <h3>Calculator Web Application</h3>
+              <p class="project-short">
+                A simple calculator that runs in the browser and handles basic arithmetic operations.
+              </p>
+              <div class="project-more">
+                <p>
+                  A beginner-friendly project that practises DOM manipulation, event handling
+                  and clean UI layout.
+                </p>
+              </div>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="project-links">
+                <a href="https://github.com/rishu-works/Calculator.git" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://rishucalc.netlify.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">My background</p>
+          <h2 class="section-title"><span class="gradient-text">Education</span></h2>
+        </div>
+
+        <div class="glass edu-card reveal">
+          <div class="edu-icon">🎓</div>
+          <div>
+            <h3>B.Tech in Computer Science &amp; Engineering</h3>
+            <p class="edu-school">Lloyd Institute of Engineering and Technology, Greater Noida</p>
+            <p class="edu-note">Currently in 3rd year</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Let's talk</p>
+          <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+          <p class="section-sub">
+            Send me a message and I'll get back to you.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass contact-info reveal">
+            <h3>Reach me directly</h3>
+            <a class="contact-line" href="mailto:rishuworks.in@gmail.com">
+              <span>📧</span> rishuworks.in@gmail.com
+            </a>
+            <!-- Replace # with your real profile links -->
+            <a class="contact-line" href="https://www.linkedin.com/in/rishu-raj10/" id="linkedinLink">
+              <span>💼</span> LinkedIn
+            </a>
+            <a class="contact-line" href="https://github.com/rishu-works" id="githubLink">
+              <span>🐙</span> GitHub
+            </a>
+          </div>
+
+          <!-- Contact form: sent to your email with Web3Forms (no backend needed) -->
+          <form class="glass contact-form reveal" id="contactForm" novalidate>
+            <!-- Paste your free Web3Forms access key here (see web3forms.com) -->
+            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
+            <input type="hidden" name="from_name" value="Portfolio Contact Form" />
+            <!-- Spam trap: real users never see or tick this -->
+            <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" />
+
+            <div class="field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" />
+              <small class="error" data-for="name"></small>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" />
+              <small class="error" data-for="email"></small>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What is this about?" />
+              <small class="error" data-for="subject"></small>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message..."></textarea>
+              <small class="error" data-for="message"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="submitBtn">Send Message</button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span>. All rights reserved.</p>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
